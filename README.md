@@ -10,7 +10,7 @@ Les extraits sont stockés dans IndexedDB sur cet appareil, pour cette adresse e
 1. Préparer un fichier autorisé de 60 secondes maximum et le placer dans audio/.
 2. Ouvrir config.json. Dans l’entrée concernée, modifier file, label et attribution, en conservant id et position. Le champ reference documente le Short de référence.
 3. Vérifier le chargement des six sons et tester le bouton. Après remplacement de tous les sons provisoires, actualiser la mention de démonstration dans index.html. Le monogramme MVB y figure également.
-4. Redéployer les fichiers du projet statique sur Vercel. Aucun framework, commande de compilation, dépendance ou variable secrète. Répertoire publié à la racine. Le déploiement initial utilise les fichiers directement. Une future connexion Git permettra la publication à chaque mise à jour.
+4. Redéployer les fichiers du projet statique sur Vercel. Aucun framework, commande de compilation, dépendance ou variable secrète. Répertoire publié à la racine. Le déploiement initial utilise les fichiers directement. Le projet Vercel mixagevolley est désormais relié au dépôt GitHub Mokaight/MixageVolley. Pour publier une mise à jour, intégrer les fichiers modifiés dans la branche main.
 
 ## Exécuter localement
 Depuis ce dossier, lancer `python -m http.server 8000`, puis ouvrir http://localhost:8000. Servir les modules JavaScript via HTTP.
