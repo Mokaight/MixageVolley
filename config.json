@@ -1,0 +1,56 @@
+[
+  {
+    "id": "son-01",
+    "label": "Super Spike",
+    "icon": "bolt",
+    "position": 1,
+    "file": "audio/son-01.wav",
+    "reference": "https://www.youtube.com/shorts/EbrxL4Vqvsk",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  },
+  {
+    "id": "son-02",
+    "label": "Monster Block",
+    "icon": "shield",
+    "position": 2,
+    "file": "audio/son-02.wav",
+    "reference": "https://www.youtube.com/shorts/eH0IUKIq4W4",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  },
+  {
+    "id": "son-03",
+    "label": "Fireball",
+    "icon": "fire",
+    "position": 3,
+    "file": "audio/son-03.wav",
+    "reference": "https://www.youtube.com/shorts/aZIj7sfybU0",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  },
+  {
+    "id": "son-04",
+    "label": "Ace Ace",
+    "icon": "target",
+    "position": 4,
+    "file": "audio/son-04.wav",
+    "reference": "https://www.youtube.com/shorts/oGkm02J-HrI",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  },
+  {
+    "id": "son-05",
+    "label": "Viser la lune",
+    "icon": "moon",
+    "position": 6,
+    "file": "audio/son-05.wav",
+    "reference": "https://www.youtube.com/shorts/c7DYWH5HWco",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  },
+  {
+    "id": "son-06",
+    "label": "Po po pololo",
+    "icon": "horn",
+    "position": 7,
+    "file": "audio/son-06.wav",
+    "reference": "https://www.youtube.com/shorts/L1zyfiLld0w",
+    "attribution": "Jingle original de démonstration MixageVolley"
+  }
+]
