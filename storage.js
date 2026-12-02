@@ -4,7 +4,7 @@ async function database(){
     const req=indexedDB.open("mixagevolley",1);
     req.onupgradeneeded=()=>req.result.createObjectStore("clips",{keyPath:"slot"});
     req.onsuccess=()=>{req.result.onversionchange=()=>{req.result.close();opening=null};resolve(req.result)};
-    req.onerror=()=>reject(req.error);req.onblocked=()=>reject(Error("Fermez les autres onglets MixageVolley puis réessayez."));
+    req.onerror=()=>reject(req.error);req.onblocked=()=>reject(Error("Fermez les autres onglets MVB Supporter puis réessayez."));
   }).catch(error=>{opening=null;throw error});
   return opening
 }
